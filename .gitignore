@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+dev.env
+logs/
+saved_models/
+datasets/
+.venv
